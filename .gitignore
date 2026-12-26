@@ -1,0 +1,22 @@
+# Vivado generated files
+**/.Xil/
+**/*.cache/
+**/*.runs/
+**/*.sim/
+**/*.gen/
+**/*.hw/
+**/*.ip_user_files/
+
+# Vivado temporary files
+*.jou
+*.log
+*.str
+*.wdb
+*.vdi
+*.pb
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
